@@ -35,7 +35,7 @@ Then:
 
 ```bash
 npm install
-# set your MongoDB URI in src/db/db.js (see .env.example)
+export MONGODB_URI=mongodb://localhost:27017/laptop-registration   # see .env.example
 node src/index.js            # or: npm run dev (nodemon)
 ```
 

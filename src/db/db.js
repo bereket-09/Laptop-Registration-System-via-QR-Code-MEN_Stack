@@ -5,7 +5,7 @@ const connectDB = async () => {
     // MOngodb connection string
     // const con = await mongoose.connect("mongodb://localhost:27017/project1", {
 
-    const con = await mongoose.connect("mongodb+srv://nextjs-2022:REDACTED_PASSWORD@cluster0.bmmne.mongodb.net/?retryWrites=true&w=majority", {
+    const con = await mongoose.connect(process.env.MONGODB_URI || "mongodb://localhost:27017/laptop-registration", {
       // dbName: "project",
       useNewUrlParser: true,
       useUnifiedTopology: true,
